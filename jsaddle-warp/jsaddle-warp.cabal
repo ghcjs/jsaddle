@@ -58,7 +58,7 @@ library
             Language.Javascript.JSaddle.WebSockets.Compat
             Language.Javascript.JSaddle.WebSockets.BatchSender
         build-depends:
-            aeson >=0.8.0.2 && <2.3,
+            aeson >=0.8.0.2 && <2.4,
             async >=2.2 && <2.3,
             bytestring >=0.10.6.0 && <0.13,
             containers >=0.5.6.2 && <0.9,
